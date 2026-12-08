@@ -67,6 +67,7 @@ My focus is on building practical, maintainable applications using modern techno
 
 <!-- ==================== PROJECTS ==================== -->
 
+
 ## 03 — Featured Projects
 
 <table>
@@ -75,24 +76,19 @@ My focus is on building practical, maintainable applications using modern techno
 
 <h3>DEVTracker</h3>
 
-Developer Productivity & Analytics Platform
+<strong>Developer Analytics Platform</strong>
 
-A centralized platform for tracking coding activity, development progress and problem-solving performance.
+Track coding activity, GitHub contributions, LeetCode progress and development goals.
 
-<strong>Key Features</strong>
+`React` `TypeScript` `REST API`
 
-- GitHub integration
-- LeetCode integration
-- Developer analytics
-- Project and goal tracking
+<br/>
 
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript"/>
-
-<br/><br/>
-
+<a href="https://devtracker-hd.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 <a href="https://github.com/harshal-269/DEVTracker">
-<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -100,68 +96,39 @@ A centralized platform for tracking coding activity, development progress and pr
 
 <h3>LocalWorker</h3>
 
-Full Stack Service Booking Platform
+<strong>Full Stack Service Booking Platform</strong>
 
-A platform connecting customers with local service professionals through a structured booking system.
+Service booking, secure authentication, worker management and role-based dashboards.
 
-<strong>Key Features</strong>
+`Java` `Spring Boot` `React` `MySQL`
 
-- Secure authentication
-- Role-based dashboards
-- Service booking management
-- Worker and admin management
+<br/>
 
-<img src="https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot"/>
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql"/>
-
-<br/><br/>
-
+<a href="https://workermanagement.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 <a href="https://github.com/harshal-269/Worker-Management">
-<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 <h3>Developer Portfolio</h3>
 
-Personal Portfolio Website
+A professional portfolio showcasing my projects, technical skills and software development journey.
 
-A modern portfolio showcasing my projects, technical expertise and development journey.
+`React` `TypeScript` `Vercel`
 
-<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react"/>
-<img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel"/>
-
-<br/><br/>
+<br/>
 
 <a href="https://harshal20-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 <a href="https://github.com/harshal-269/harshal-portfolio">
-<img src="https://img.shields.io/badge/Source-161B22?style=for-the-badge&logo=github"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Data Structures & Algorithms</h3>
-
-Problem Solving Repository
-
-A collection of algorithm implementations and programming exercises focused on computational efficiency and problem-solving.
-
-<img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk"/>
-<img src="https://img.shields.io/badge/Algorithms-161B22?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/harshal-269/DSA">
-<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -170,34 +137,31 @@ A collection of algorithm implementations and programming exercises focused on c
 
 ---
 
+
+---
+
 <!-- ==================== GITHUB ANALYTICS ==================== -->
+
 
 ## 04 — GitHub Analytics
 
 <div align="center">
 
-<a href="https://github.com/harshal-269">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshal-269&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub Statistics"/>
-</a>
-<a href="https://github.com/harshal-269?tab=repositories">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-269&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Languages"/>
-</a>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshal-269&theme=github_dark" alt="GitHub Profile Overview"/>
 
-<br/><br/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshal-269&theme=github_dark" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harshal-269&theme=github_dark" alt="Repository Languages"/>
 
 ### Contribution Streak
 
-<a href="https://github.com/harshal-269">
-<img width="90%" src="https://streak-stats.demolab.com/?user=harshal-269&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
-</a>
+<img width="75%" src="https://streak-stats.demolab.com/?user=harshal-269&theme=github-dark-blue&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub Streak"/>
 
-<br/><br/>
-
-### Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&bg_color=0D1117&color=58A6FF&line=2563EB&point=FFFFFF&area=true&area_color=2563EB&hide_border=true" alt="GitHub Activity Graph"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshal-269&theme=github_dark" alt="Most Committed Languages"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=harshal-269&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
+
+---
 
 ---
 
