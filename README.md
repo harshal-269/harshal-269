@@ -1,239 +1,113 @@
 
-<h1 align="center">Harshal Darandale</h1>
+<div align="center">
 
-<h3 align="center">
-Java Backend Developer & Full-Stack Engineering Student
-</h3>
+# Harshal Darandale
 
-<p align="center">
-Building reliable applications with Java, Spring Boot and modern web technologies.
-</p>
+**Backend & Full-Stack Developer**
 
-<p align="center">
-  <a href="https://harshal20-portfolio.vercel.app/"><b>Portfolio</b></a>
-  &nbsp; • &nbsp;
-  <a href="https://www.linkedin.com/in/harshal-darandale-65a5132b5/"><b>LinkedIn</b></a>
-  &nbsp; • &nbsp;
-  <a href="https://leetcode.com/u/harshal-269/"><b>LeetCode</b></a>
-</p>
+Java · Spring Boot · React · TypeScript
+
+Engineering student building practical software solutions
+with a backend-first approach.
+
+</div>
 
 ---
 
-## About
+## Developer Profile
 
-I'm an engineering student focused on backend development,
-full-stack applications and computer science fundamentals.
+I develop full-stack applications with a focus on backend
+architecture, RESTful APIs, application security and
+relational database systems.
 
-I build applications that combine structured backend architecture,
-secure authentication, relational databases and responsive interfaces.
+My current interests include software architecture,
+system design and algorithmic problem-solving.
 
-- **Primary stack:** Java, Spring Boot, React and TypeScript.
-- **Engineering interests:** REST APIs, application security and database architecture.
-- **Currently building:** DEVTracker and LocalWorker.
-- **Currently learning:** System design and advanced backend engineering.
-- **Problem solving:** Data Structures and Algorithms in Java.
+## Selected Projects
 
----
-
-## Technical Skills
-
-| Domain | Technologies |
-| :--- | :--- |
-| Languages | Java, TypeScript, JavaScript, SQL |
-| Backend | Spring Boot, Spring MVC, Spring Data JPA, Hibernate |
-| Security | Spring Security, JWT, OAuth 2.0, RBAC |
-| Frontend | React, Vite, Tailwind CSS, HTML, CSS |
-| Database | MySQL, TiDB Cloud, Flyway |
-| Deployment | Docker, Render, Vercel |
-| Developer Tools | Git, GitHub, Maven, Postman, IntelliJ IDEA |
-
----
-
-## Featured Projects
-
-### [DEVTracker](https://github.com/harshal-269/DEVTracker)
+### 01. DEVTracker
 
 **Developer Productivity & Analytics Platform**
 
-A unified workspace for monitoring coding activity, learning
-progress and software development projects.
+A unified workspace for coding analytics, learning progress
+and developer productivity.
 
-- GitHub and LeetCode analytics with activity calendars.
-- DSA roadmap, project management and goal tracking.
-- Email OTP, JWT sessions and OAuth authentication.
-- Interactive dashboards, historical reports and insights.
+- GitHub and LeetCode integration
+- DSA progress and project management
+- Authentication and developer dashboards
 
-`Java 21` `Spring Boot` `React` `TypeScript` `MySQL` `Docker`
+`Java` `Spring Boot` `React` `TypeScript` `MySQL`
 
-[Live Application](https://devtracker-lyart.vercel.app/)
-· [Source Code](https://github.com/harshal-269/DEVTracker)
+[Explore repository](https://github.com/harshal-269/DEVTracker)
 
-### [LocalWorker](https://github.com/harshal-269/Worker-Management)
+---
+
+### 02. LocalWorker
 
 **Full-Stack Service Booking Platform**
 
-A marketplace connecting customers with local service providers
-through a centralized booking and management system.
+A marketplace connecting customers with local professionals
+through a structured service management system.
 
-- Customer, worker and administrator dashboards.
-- Service discovery and booking lifecycle management.
-- Worker approval and role-based authorization.
-- REST APIs, database persistence and secure authentication.
+- Customer, worker and administrator workflows
+- Booking lifecycle and service management
+- Role-based authorization and authentication
 
-`Java 21` `Spring Boot` `React` `TypeScript` `TiDB` `JWT`
+`Java` `Spring Boot` `React` `TypeScript` `TiDB`
 
-[Live Application](https://worker-management-lovat.vercel.app/)
-· [Source Code](https://github.com/harshal-269/Worker-Management)
-
-### Other Work
-
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| Developer Portfolio | Personal website showcasing my engineering work | [Website](https://harshal20-portfolio.vercel.app/) · [Code](https://github.com/harshal-269/harshal-portfolio) |
-| DSA in Java | Data structures, algorithms and coding practice | [Repository](https://github.com/harshal-269/DSA) |
+[Explore repository](https://github.com/harshal-269/Worker-Management)
 
 ---
 
-## GitHub Contributions
+### Additional Work
 
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://streak-stats.demolab.com/?user=harshal-269&theme=github-dark-blue&hide_border=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://streak-stats.demolab.com/?user=harshal-269&theme=default&hide_border=true"
-    />
-    <img
-      width="85%"
-      src="https://streak-stats.demolab.com/?user=harshal-269&theme=default&hide_border=true"
-      alt="GitHub total contributions, current streak and longest streak"
-    />
-  </picture>
-</p>
-
-<p align="center">
-  <sub>Total Contributions · Current Streak · Longest Streak</sub>
-</p>
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&theme=github-compact&hide_border=true&area=true"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&theme=github-light&hide_border=true&area=true"
-    />
-    <img
-      width="100%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&theme=github-light&hide_border=true&area=true"
-      alt="GitHub contribution activity"
-    />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/harshal-269">View contribution history</a>
-</p>
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api?username=harshal-269&show_icons=true&theme=github_dark&hide_border=true"
-    />
-    <img
-      width="48%"
-      src="https://github-readme-stats.vercel.app/api?username=harshal-269&show_icons=true&theme=default&hide_border=true"
-      alt="GitHub commits, stars, pull requests and issues"
-    />
-  </picture>
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-269&layout=compact&theme=github_dark&hide_border=true"
-    />
-    <img
-      width="40%"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-269&layout=compact&theme=default&hide_border=true"
-      alt="Repository language distribution"
-    />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/harshal-269?tab=repositories">Repositories</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/harshal-269?tab=followers">Followers</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/harshal-269?tab=stars">Starred Repositories</a>
-</p>
-
----
-
-## LeetCode & Problem Solving
-
-Strengthening my algorithmic thinking and computer science
-fundamentals through consistent problem-solving in Java.
-
-<p align="center">
-  <a href="https://leetcode.com/u/harshal-269/">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://leetcard.jacoblin.cool/harshal-269?theme=dark&ext=heatmap"
-      />
-      <img
-        width="80%"
-        src="https://leetcard.jacoblin.cool/harshal-269?theme=light&ext=heatmap"
-        alt="LeetCode solved problems and submission calendar"
-      />
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/harshal-269/"><b>LeetCode Profile</b></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/harshal-269/DSA"><b>DSA Repository</b></a>
-</p>
-
----
-
-## Current Learning Focus
-
-| Backend Engineering | Computer Science |
+| Project | Description |
 | :--- | :--- |
-| Advanced Java & Spring Boot | Data Structures & Algorithms |
-| API Design & Security | Algorithm Optimization |
-| Database Transactions | Time & Space Complexity |
-| Application Architecture | System Design |
-| Cloud Deployment | Software Engineering Principles |
+| [Developer Portfolio](https://github.com/harshal-269/harshal-portfolio) | Personal engineering portfolio |
+| [DSA](https://github.com/harshal-269/DSA) | Data structures and algorithm implementations |
+
+## Technical Expertise
+
+| Area | Technologies |
+| :--- | :--- |
+| Programming | Java, TypeScript, JavaScript, SQL |
+| Backend | Spring Boot, Hibernate, Spring Data JPA |
+| Frontend | React, Vite, Tailwind CSS |
+| Security | Spring Security, JWT, OAuth 2.0 |
+| Database | MySQL, TiDB Cloud |
+| Infrastructure | Docker, Render, Vercel |
+| Tools | Git, GitHub, Maven, Postman |
+
+## Development Activity
+
+[View GitHub contributions and activity](https://github.com/harshal-269)
+
+<!-- Generated GitHub analytics will appear here. -->
+
+## Problem Solving
+
+Practicing data structures and algorithms in Java,
+with a focus on efficient and maintainable solutions.
+
+[Explore DSA solutions](https://github.com/harshal-269/DSA)
+
+<!-- Generated LeetCode analytics will appear here. -->
+
+## Current Focus
+
+- Advanced Java and backend engineering
+- System design and software architecture
+- Data structures and algorithms
+- Secure and maintainable application development
 
 ---
 
-## Connect
+<div align="center">
 
-<p align="center">
-  <a href="https://harshal20-portfolio.vercel.app/"><b>Portfolio</b></a>
-  &nbsp; / &nbsp;
-  <a href="https://www.linkedin.com/in/harshal-darandale-65a5132b5/"><b>LinkedIn</b></a>
-  &nbsp; / &nbsp;
-  <a href="https://github.com/harshal-269"><b>GitHub</b></a>
-  &nbsp; / &nbsp;
-  <a href="https://leetcode.com/u/harshal-269/"><b>LeetCode</b></a>
-</p>
+**Harshal Darandale**
 
----
+[GitHub](https://github.com/harshal-269)
 
-<p align="center">
-  <sub>Learning continuously. Building thoughtfully. Improving consistently.</sub>
-</p>
+Building software. Developing skills. Solving problems.
+
+</div>
