@@ -151,21 +151,42 @@ A responsive personal portfolio showcasing my technical skills, projects and sof
 
 ---
 
-## 🧠 Data Structures & Algorithms
 
-Continuously improving my problem-solving abilities through Java and structured DSA practice.
+## 🧠 Data Structures, Algorithms & LeetCode
 
-| Topic | Focus |
+Passionate about algorithmic problem-solving and continuously improving my understanding of data structures, time complexity and efficient algorithms using Java.
+
+<div align="center">
+
+<a href="https://leetcode.com/u/harshal-269/">
+  <img src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Statistics" width="80%" />
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/harshal-269/">
+  <img src="https://img.shields.io/badge/LeetCode-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://github.com/harshal-269/DSA">
+  <img src="https://img.shields.io/badge/DSA-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+### 📚 Problem-Solving Focus
+
+| Data Structures | Algorithms |
 | :--- | :--- |
-| Arrays & Strings | Problem Solving |
-| Linked Lists | Data Structures |
-| Stacks & Queues | Implementation |
-| Trees & Graphs | Traversal Algorithms |
-| Searching & Sorting | Algorithm Design |
-| Recursion & Backtracking | Logical Thinking |
-| Dynamic Programming | Optimization |
+| Arrays & Strings | Searching & Sorting |
+| Linked Lists | Recursion & Backtracking |
+| Stacks & Queues | Sliding Window |
+| Hashing | Two Pointers |
+| Trees & Graphs | BFS & DFS |
+| Heaps | Dynamic Programming |
 
-[Explore my DSA Repository →](https://github.com/harshal-269/DSA)
+---
+
 
 ---
 
