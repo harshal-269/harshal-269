@@ -1,199 +1,110 @@
 
-<!-- ==================== HEADER ==================== -->
+<!-- PROFILE INTRODUCTION -->
 
-<div align="center">
+# Harshal Darandale
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:38BDF8&height=230&section=header&text=Harshal%20Darandale&fontSize=45&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=Java%20Backend%20%7C%20Full-Stack%20Developer&descAlignY=55&descSize=19" />
+**Software Developer · Java Backend & Full-Stack Engineering**
 
-<a href="https://github.com/harshal-269">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Java+%26+Spring+Boot+Developer;Building+Full-Stack+Applications;Data+Structures+%26+Algorithms;Backend+Engineering+Enthusiast;Turning+Ideas+Into+Real-World+Solutions" alt="Typing SVG" />
-</a>
+Engineering student focused on building reliable backend systems,
+maintainable full-stack applications, and solving real-world problems
+through software.
 
-<br/>
-
-<a href="https://harshal20-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/harshal-darandale-65a5132b5/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/harshal-269/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="https://github.com/harshal-269">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=harshal-269&label=Profile%20Views&color=2563EB&style=flat-square" />
-<img src="https://img.shields.io/github/followers/harshal-269?label=Followers&style=flat-square&color=2563EB&logo=github" />
-<img src="https://img.shields.io/github/stars/harshal-269?affiliations=OWNER&style=flat-square&color=2563EB&logo=github&label=Total%20Stars" />
-
-</div>
-
-<!-- ==================== ABOUT ME ==================== -->
-
-## 👨‍💻 About Me
-
-I'm an engineering student and software developer passionate about **backend engineering, full-stack development and algorithmic problem-solving**.
-
-I enjoy transforming ideas into functional applications, designing RESTful APIs, working with databases and building software that addresses real-world problems.
-
-```java
-public class Developer {
-
-    String name = "Harshal Darandale";
-
-    String[] roles = {
-        "Engineering Student",
-        "Java Backend Developer",
-        "Full-Stack Developer"
-    };
-
-    String[] currentFocus = {
-        "Data Structures & Algorithms",
-        "Backend Architecture",
-        "Full-Stack Development",
-        "System Design"
-    };
-
-    String goal = "Build reliable and meaningful software";
-}
-```
-
-- 🔭 Currently building **DEVTracker** and **LocalWorker**.
-- 🌱 Learning advanced Java, Spring Boot and system design.
-- 🧠 Improving problem-solving skills through LeetCode.
-- ⚙️ Interested in API development, authentication and database architecture.
-- ☁️ Exploring cloud deployment and scalable software systems.
-- 🌐 Portfolio: **[harshal20-portfolio.vercel.app](https://harshal20-portfolio.vercel.app/)**
+[Portfolio](https://harshal20-portfolio.vercel.app/)
+&nbsp; / &nbsp;
+[LinkedIn](https://www.linkedin.com/in/harshal-darandale-65a5132b5/)
+&nbsp; / &nbsp;
+[LeetCode](https://leetcode.com/u/harshal-269/)
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+### 01 — About
 
-## 🛠️ Technical Arsenal
+I work primarily with **Java, Spring Boot, React and TypeScript**,
+with a growing interest in backend architecture, database design,
+application security and system design.
 
-<div align="center">
+My approach to development is centered around understanding problems,
+designing practical solutions and building applications that are
+maintainable, secure and useful.
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,ts,js,html,css&theme=dark" />
-
-### Backend Engineering
-
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square" />
-<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
-<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens" />
-<img src="https://img.shields.io/badge/OAuth_2.0-4285F4?style=flat-square" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square" />
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" />
-
-### Database & Persistence
-
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/TiDB_Cloud-4479A1?style=flat-square" />
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square" />
-
-### Development Tools & Deployment
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,idea,vscode,vercel&theme=dark&perline=7" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-
-</div>
+- Building end-to-end applications with modern web technologies.
+- Working with REST APIs, authentication and relational databases.
+- Strengthening algorithmic problem-solving through Java and LeetCode.
+- Exploring software architecture, cloud infrastructure and deployment.
 
 ---
 
-<!-- ==================== PROJECTS ==================== -->
-
-## 🚀 Featured Projects
+### 02 — Selected Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">📊 DEVTracker</h3>
+<h3>DEVTracker</h3>
 
-<p align="center">
-<strong>Developer Productivity & Analytics Platform</strong>
-</p>
+<sub>DEVELOPER PRODUCTIVITY & ANALYTICS</sub>
 
-A unified developer workspace for tracking coding activity, learning progress and software development projects.
+<br/><br/>
 
-**Core Features**
+A unified developer workspace that brings coding activity,
+learning progress and project management into one platform.
 
-- GitHub & LeetCode integration
-- Developer analytics
-- Coding activity tracking
-- DSA roadmap
-- Project & task management
-- Goals and progress tracking
-- JWT, OTP & OAuth authentication
+<strong>Highlights</strong>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,mysql,docker&theme=dark" />
-</p>
+<ul>
+<li>GitHub and LeetCode integration</li>
+<li>Developer analytics and activity tracking</li>
+<li>DSA roadmap and learning progress</li>
+<li>Projects, tasks and goal management</li>
+<li>JWT, email OTP and OAuth authentication</li>
+</ul>
 
-<p align="center">
-<a href="https://devtracker-lyart.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/harshal-269/DEVTracker">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+<code>Java</code>
+<code>Spring Boot</code>
+<code>React</code>
+<code>TypeScript</code>
+<code>MySQL</code>
+
+<br/><br/>
+
+<a href="https://devtracker-lyart.vercel.app/"><strong>Live application ↗</strong></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/harshal-269/DEVTracker">Source code ↗</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3 align="center">🛠️ LocalWorker</h3>
+<h3>LocalWorker</h3>
 
-<p align="center">
-<strong>Full-Stack Service Booking Platform</strong>
-</p>
+<sub>FULL-STACK SERVICE MARKETPLACE</sub>
 
-A service marketplace connecting customers with local professionals through a centralized booking and management system.
+<br/><br/>
 
-**Core Features**
+A service-booking platform connecting customers with local
+professionals through a structured booking and management system.
 
-- Customer, worker & admin roles
-- Service discovery
-- Booking lifecycle management
-- Worker approval system
-- Role-based authorization
-- JWT & Google OAuth
-- RESTful API architecture
+<strong>Highlights</strong>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,mysql,docker&theme=dark" />
-</p>
+<ul>
+<li>Customer, worker and administrator roles</li>
+<li>Service discovery and worker management</li>
+<li>Booking lifecycle management</li>
+<li>Role-based access and worker approval</li>
+<li>JWT and Google OAuth authentication</li>
+</ul>
 
-<p align="center">
-<a href="https://worker-management-lovat.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/harshal-269/Worker-Management">
-<img src="https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+<code>Java</code>
+<code>Spring Boot</code>
+<code>React</code>
+<code>TypeScript</code>
+<code>TiDB</code>
+
+<br/><br/>
+
+<a href="https://worker-management-lovat.vercel.app/"><strong>Live application ↗</strong></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/harshal-269/Worker-Management">Source code ↗</a>
 
 </td>
 </tr>
@@ -201,43 +112,47 @@ A service marketplace connecting customers with local professionals through a ce
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">🌐 Developer Portfolio</h3>
+<h3>Developer Portfolio</h3>
 
-A responsive personal portfolio showcasing my projects, technical skills and development journey.
+<sub>PERSONAL WEBSITE</sub>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,ts,vite,vercel&theme=dark" />
-</p>
+<br/><br/>
 
-<p align="center">
-<a href="https://harshal20-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Visit_Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/harshal-269/harshal-portfolio">
-<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-</p>
+A responsive portfolio presenting my engineering projects,
+technical capabilities and development journey.
+
+<code>React</code>
+<code>TypeScript</code>
+<code>Vite</code>
+
+<br/><br/>
+
+<a href="https://harshal20-portfolio.vercel.app/"><strong>Visit website ↗</strong></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/harshal-269/harshal-portfolio">Source code ↗</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3 align="center">🧠 DSA in Java</h3>
+<h3>Data Structures & Algorithms</h3>
 
-A collection of data structures, algorithms and problem-solving implementations documenting my learning journey.
+<sub>PROBLEM SOLVING & COMPUTER SCIENCE</sub>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,git,github&theme=dark" />
-</p>
+<br/><br/>
 
-<p align="center">
-<a href="https://github.com/harshal-269/DSA">
-<img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-</p>
+A growing collection of Java implementations covering
+fundamental data structures, algorithms and coding problems.
+
+<code>Java</code>
+<code>Algorithms</code>
+<code>Problem Solving</code>
+
+<br/><br/>
+
+<a href="https://github.com/harshal-269/DSA"><strong>Repository ↗</strong></a>
+&nbsp;·&nbsp;
+<a href="https://leetcode.com/u/harshal-269/">LeetCode ↗</a>
 
 </td>
 </tr>
@@ -245,113 +160,154 @@ A collection of data structures, algorithms and problem-solving implementations 
 
 ---
 
-<!-- ==================== GITHUB ANALYTICS ==================== -->
+### 03 — Engineering Toolkit
 
-## 📊 GitHub Analytics
+<table>
+<tr>
+<td width="180"><strong>Languages</strong></td>
+<td>
+<img height="32" src="https://skillicons.dev/icons?i=java,ts,js,html,css&theme=dark" />
+</td>
+</tr>
 
-<div align="center">
+<tr>
+<td><strong>Backend</strong></td>
+<td>
+<img height="32" src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" />
+</td>
+</tr>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshal-269&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+<tr>
+<td><strong>Frontend</strong></td>
+<td>
+<img height="32" src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" />
+</td>
+</tr>
 
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-269&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Most Used Languages" />
+<tr>
+<td><strong>Database</strong></td>
+<td>
+<img height="32" src="https://skillicons.dev/icons?i=mysql&theme=dark" />
+</td>
+</tr>
 
-</div>
+<tr>
+<td><strong>Infrastructure</strong></td>
+<td>
+<img height="32" src="https://skillicons.dev/icons?i=docker,git,github,vercel&theme=dark" />
+</td>
+</tr>
 
-<!-- ==================== GITHUB STREAK ==================== -->
+<tr>
+<td><strong>Development Tools</strong></td>
+<td>
+<img height="32" src="https://skillicons.dev/icons?i=idea,vscode,postman&theme=dark" />
+</td>
+</tr>
+</table>
 
-## 🔥 GitHub Contribution Streak
+**Backend & Architecture**
+
+`REST APIs` · `Spring Security` · `Spring Data JPA` · `JWT` · `OAuth 2.0` · `RBAC`
+
+**Data & Infrastructure**
+
+`MySQL` · `TiDB Cloud` · `SQL` · `Docker` · `Render` · `Vercel`
+
+---
+
+### 04 — GitHub Activity
+
+<sub>CONTRIBUTIONS, DEVELOPMENT CONSISTENCY & REPOSITORY INSIGHTS</sub>
+
+<br/>
 
 <div align="center">
 
 <a href="https://github.com/harshal-269">
-<img width="85%" src="https://streak-stats.demolab.com?user=harshal-269&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&border_radius=10" alt="GitHub Contribution Streak" />
+<img width="98%" src="https://streak-stats.demolab.com?user=harshal-269&theme=github-dark-blue&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&border_radius=8" alt="GitHub contribution streak" />
 </a>
 
-<p>
-<strong>Total Contributions • Current Streak • Longest Streak</strong>
-</p>
+<br/><br/>
 
-</div>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshal-269&show_icons=true&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshal-269&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000&title_color=58A6FF&langs_count=6" alt="Repository language distribution" />
 
-## 📈 Contribution Activity
+<br/><br/>
 
-<div align="center">
-
-<a href="https://github.com/harshal-269">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&bg_color=0D1117&color=38BDF8&line=2563EB&point=FFFFFF&area=true&area_color=1D4ED8&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Activity Graph" />
-</a>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=harshal-269&bg_color=0D1117&color=8B949E&line=58A6FF&point=C9D1D9&area=true&area_color=1F6FEB&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity" />
 
 </div>
 
 ---
 
-<!-- ==================== LEETCODE ==================== -->
+### 05 — Problem Solving
 
-## 🧩 LeetCode & Problem Solving
+<sub>DATA STRUCTURES, ALGORITHMS & COMPETITIVE PROGRAMMING</sub>
 
-Continuously developing my algorithmic thinking, problem-solving abilities and understanding of time and space complexity through Java.
+<br/>
+
+Developing a stronger foundation in computer science through
+structured DSA practice and algorithmic problem-solving in Java.
 
 <div align="center">
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img width="85%" src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Fira%20Code&ext=heatmap&radius=10" alt="LeetCode Statistics and Submission Heatmap" />
+<img width="85%" src="https://leetcard.jacoblin.cool/harshal-269?theme=dark&font=Inter&ext=heatmap&radius=8" alt="LeetCode statistics and submission activity" />
 </a>
 
 <br/><br/>
 
 <a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/View_LeetCode_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+View LeetCode Profile ↗
 </a>
+&nbsp; · &nbsp;
 <a href="https://github.com/harshal-269/DSA">
-<img src="https://img.shields.io/badge/Explore_DSA_Repository-181717?style=for-the-badge&logo=github&logoColor=white" />
+Explore DSA Repository ↗
 </a>
 
 </div>
 
-### Problem-Solving Focus
+<br/>
 
-| Data Structures | Algorithms & Techniques |
+| Area | Learning Focus |
 | :--- | :--- |
-| Arrays & Strings | Searching & Sorting |
-| Linked Lists | Two Pointers |
-| Stacks & Queues | Sliding Window |
-| Hash Maps & Sets | Recursion & Backtracking |
-| Trees & Binary Search Trees | BFS & DFS |
-| Graphs | Greedy Algorithms |
-| Heaps & Priority Queues | Dynamic Programming |
+| Fundamentals | Arrays, strings, hashing |
+| Linear Structures | Linked lists, stacks, queues |
+| Non-linear Structures | Trees, graphs, heaps |
+| Algorithmic Techniques | Two pointers, sliding window, recursion |
+| Advanced Problem Solving | Backtracking, greedy algorithms, dynamic programming |
 
 ---
 
-<!-- ==================== DEVELOPMENT FOCUS ==================== -->
-
-## 🎯 Current Development Focus
+### 06 — Currently Exploring
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### ⚙️ Backend Engineering
+<strong>Backend Engineering</strong>
 
-- Java & Spring Boot
-- RESTful API design
-- Authentication & authorization
-- Database relationships
-- Transaction management
-- Backend architecture
+<ul>
+<li>Advanced Java and Spring Boot</li>
+<li>API design and application security</li>
+<li>Database transactions and optimization</li>
+<li>Scalable backend architecture</li>
+</ul>
 
 </td>
+
 <td width="50%" valign="top">
 
-### 🚀 Software Engineering
+<strong>Software Engineering</strong>
 
-- Data Structures & Algorithms
-- System design fundamentals
-- Full-stack development
-- Cloud deployment
-- Clean code practices
-- Application performance
+<ul>
+<li>System design fundamentals</li>
+<li>Data structures and algorithms</li>
+<li>Cloud deployment and infrastructure</li>
+<li>Clean and maintainable code</li>
+</ul>
 
 </td>
 </tr>
@@ -359,53 +315,26 @@ Continuously developing my algorithmic thinking, problem-solving abilities and u
 
 ---
 
-<!-- ==================== ENGINEERING PHILOSOPHY ==================== -->
+### 07 — Connect
 
-## 💡 Engineering Philosophy
+Interested in software engineering, open-source collaboration
+and building practical applications.
 
-<div align="center">
-
-> **Understand the problem. Design the solution. Build with purpose. Improve continuously.**
-
-</div>
-
-I believe good software is not just about making things work. It is about making them understandable, maintainable, reliable and useful.
+<a href="https://harshal20-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-21262D?style=flat-square&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/harshal-darandale-65a5132b5/">
+<img src="https://img.shields.io/badge/LinkedIn-21262D?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/harshal-269/">
+<img src="https://img.shields.io/badge/LeetCode-21262D?style=flat-square&logo=leetcode&logoColor=FFA116" />
+</a>
+<a href="https://github.com/harshal-269">
+<img src="https://img.shields.io/badge/GitHub-21262D?style=flat-square&logo=github&logoColor=white" />
+</a>
 
 ---
 
-<!-- ==================== CONNECT ==================== -->
-
-## 🤝 Let's Connect
-
 <div align="center">
-
-I'm interested in software development, collaborative projects, technical discussions and opportunities to learn and grow as an engineer.
-
-<br/>
-
-<a href="https://www.linkedin.com/in/harshal-darandale-65a5132b5/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://harshal20-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/harshal-269/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="https://github.com/harshal-269">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-### Thanks for visiting my profile!
-
-**Always learning. Always building. Always improving.**
-
-<sub>Designed with passion for software engineering.</sub>
-
+<sub>Building with purpose. Learning through practice.</sub>
 </div>
-
-<!-- ==================== FOOTER ==================== -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:38BDF8&height=130&section=footer" />
