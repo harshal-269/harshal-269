@@ -80,16 +80,26 @@ LocalWorker streamlines service discovery and booking through role-based dashboa
 - Worker profile management and administrative approval.
 - Razorpay payment checkout with backend verification and webhook processing.
 
-**Tech Stack**
+**Verified Tech Stack**
 
 <p>
-  <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Java_21-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot_4.1.1-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 4.1.1" />
+  <img src="https://img.shields.io/badge/Spring_Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-161B22?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring Data JPA" />
   <img src="https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/Razorpay-161B22?style=flat-square&logo=razorpay&logoColor= white" alt="Razorpay" />
+  <img src="https://img.shields.io/badge/Google_OAuth_2.0-161B22?style=flat-square&logo=google&logoColor=white" alt="Google OAuth 2.0" />
+  <img src="https://img.shields.io/badge/MySQL_/_TiDB-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL and TiDB" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/React_19-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Vite_8-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite 8" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_4-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/Axios-161B22?style=flat-square&logo=axios&logoColor=5A29E4" alt="Axios" />
+  <img src="https://img.shields.io/badge/Razorpay_Test_Mode-161B22?style=flat-square&logo=razorpay&logoColor=white" alt="Razorpay Test Mode" />
+  <img src="https://img.shields.io/badge/Maven-161B22?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+</p>
 </p>
 
 <p>
@@ -116,17 +126,29 @@ NexDrive provides authenticated users with a workspace to upload, organize, prev
 - Cloudflare R2 object-storage integration and TiDB Cloud database configuration.
 - Dockerfiles for the Auth, Drive, and Storage application services.
 
-**Architecture & Tech Stack**
+**Verified Architecture & Tech Stack**
 
 <p>
   <img src="https://img.shields.io/badge/Java_21-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
-  <img src="https://img.shields.io/badge/Spring_Boot-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring_Boot_4.1.1-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 4.1.1" />
   <img src="https://img.shields.io/badge/Spring_Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-161B22?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/Spring_Cloud_Eureka-161B22?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring Cloud Netflix Eureka" />
+  <img src="https://img.shields.io/badge/OpenFeign-161B22?style=flat-square" alt="OpenFeign" />
+  <img src="https://img.shields.io/badge/JWT_RSA-161B22?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT with RSA" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-161B22?style=flat-square" alt="OAuth 2.0" />
+</p>
+<p>
   <img src="https://img.shields.io/badge/React_19-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React_Router-161B22?style=flat-square&logo=reactrouter&logoColor=CA4245" alt="React Router" />
+  <img src="https://img.shields.io/badge/Vite_6-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite 6" />
   <img src="https://img.shields.io/badge/MySQL_/_TiDB-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL and TiDB" />
-  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/H2-161B22?style=flat-square" alt="H2" />
+  <img src="https://img.shields.io/badge/AWS_SDK_S3-161B22?style=flat-square&logo=amazons3&logoColor=569A31" alt="AWS SDK S3" />
   <img src="https://img.shields.io/badge/Cloudflare_R2-161B22?style=flat-square&logo=cloudflare&logoColor=F38020" alt="Cloudflare R2" />
+  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Maven-161B22?style=flat-square&logo=apachemaven&logoColor=C71A36" alt="Maven" />
+</p>
 </p>
 
 <p>
@@ -150,12 +172,30 @@ DEVTracker brings development activity and problem-solving progress into one pla
 - Developer analytics and insights.
 - Project and goal management.
 
-**Tech Stack**
+**Verified Tech Stack**
 
 <p>
-  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Java_21-161B22?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot_4.1.3-161B22?style=flat-square&logo=springboot&logoColor=6DB33F" alt="Spring Boot 4.1.3" />
+  <img src="https://img.shields.io/badge/Spring_Security-161B22?style=flat-square&logo=springsecurity&logoColor=6DB33F" alt="Spring Security" />
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-161B22?style=flat-square&logo=spring&logoColor=6DB33F" alt="Spring Data JPA" />
+  <img src="https://img.shields.io/badge/JWT-161B22?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/OAuth_2.0-161B22?style=flat-square" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/Flyway-161B22?style=flat-square&logo=flyway&logoColor=CC0200" alt="Flyway" />
+  <img src="https://img.shields.io/badge/MySQL_/_TiDB-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL and TiDB" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/React_19-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19" />
   <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/REST_API-161B22?style=flat-square" alt="REST API" />
+  <img src="https://img.shields.io/badge/Vite_8-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite 8" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_4-161B22?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS 4" />
+  <img src="https://img.shields.io/badge/TanStack_Query-161B22?style=flat-square&logo=reactquery&logoColor=FF4154" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Axios-161B22?style=flat-square&logo=axios&logoColor=5A29E4" alt="Axios" />
+  <img src="https://img.shields.io/badge/Recharts-161B22?style=flat-square" alt="Recharts" />
+  <img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Render-161B22?style=flat-square&logo=render&logoColor=white" alt="Render" />
+  <img src="https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+</p>
 </p>
 
 <p>
