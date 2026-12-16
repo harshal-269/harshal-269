@@ -215,7 +215,7 @@ DEVTracker brings development activity and problem-solving progress into one pla
 
 <p>A separate space showcasing my background, technical skills, projects, and developer journey.</p>
 
-<a href="https://github.com/harshal-269/harshal-portfolio">Portfolio Source Code</a>
+<a href="https://github.com/harshal-269/harshal-portfolio"><img src="https://img.shields.io/badge/Portfolio_Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio source code" /></a>
 
 </div>
 
