@@ -152,11 +152,9 @@ NexDrive provides authenticated users with a workspace to upload, organize, prev
 </p>
 
 <p>
+  <a href="https://nexdrive-20.vercel.app/drive"><img src="https://img.shields.io/badge/Live_Demo-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="NexDrive live demo" /></a>
   <a href="https://github.com/harshal-269/NexDrive"><img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="NexDrive source code" /></a>
-  <img src="https://img.shields.io/badge/Status-Actively_in_Development-8B6F00?style=for-the-badge" alt="Actively in development" />
 </p>
-
-<sub>Note: NexDrive is actively under development; production deployment and comprehensive end-to-end verification are still in progress.</sub>
 
 ---
 
