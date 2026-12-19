@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"><defs><radialGradient id="g"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.28"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+<rect x="1" y="1" width="1198" height="148" rx="18" fill="#161b22" stroke="#22d3ee" stroke-opacity="0.5"/>
+<circle cx="1120" cy="30" r="200" fill="url(#g)"/>
+<rect x="1" y="1" width="8" height="148" rx="4" fill="#22d3ee"/>
+<text x="44" y="108" font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="92" font-weight="800" fill="#22d3ee" fill-opacity="0.28">02</text>
+<text x="190" y="52" font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="14" fill="#22d3ee" letter-spacing="4">PROJECT 02  ·  MICROSERVICES</text>
+<text x="190" y="98" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="42" font-weight="800" fill="#e6edf3">NexDrive</text>
+<text x="190" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#8b949e">Cloud Drive with Microservices Architecture</text>
+<g fill="#22d3ee" fill-opacity="0.65"><circle cx="1090" cy="62" r="7"/><circle cx="1130" cy="62" r="7"/><circle cx="1110" cy="96" r="7"/></g><g stroke="#22d3ee" stroke-opacity="0.45" stroke-width="2"><path d="M1090 62 L1130 62 M1090 62 L1110 96 M1130 62 L1110 96"/></g>
+</svg>

@@ -1,12 +1,8 @@
-<!-- ======================= HEADER ======================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=230&section=header&text=Harshal%20Darandale&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Engineering%20Student&descAlignY=58&descSize=17" alt="Harshal Darandale" />
+<img src="./assets/banner.svg" alt="Harshal Darandale - Software Developer and Engineering Student" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+%26+Spring+Boot+Developer;Full+Stack+Development;Data+Structures+%26+Algorithms;Building+Real-World+Applications" alt="Developer introduction" />
-</a>
+<br/>
 
 <p>
   <a href="https://harshal20-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -14,29 +10,31 @@
   <a href="https://leetcode.com/u/harshal-269/"><img src="https://img.shields.io/badge/LeetCode-161B22?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
 </p>
 
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=harshal-269&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-about.svg" width="100%" alt="About Me" />
 
 I'm an **Artificial Intelligence and Data Science engineering student** passionate about software engineering, backend development, and building practical digital solutions.
 
 I enjoy transforming ideas into functional applications, exploring modern development technologies, and strengthening my problem-solving abilities through consistent learning.
 
-| | |
-|:---|:---|
-| **Primary Focus** | Full Stack Development & Backend Engineering |
-| **Core Technologies** | Java, Spring Boot, React, TypeScript |
-| **Currently Learning** | Data Structures, Algorithms & System Design |
-| **Interests** | Software Architecture, APIs & Scalable Applications |
-| **Development Philosophy** | Clean Code, Continuous Learning & Practical Solutions |
+<div align="center">
+<img src="./assets/about.svg" alt="Primary focus: Full Stack Development and Backend Engineering. Core technologies: Java, Spring Boot, React, TypeScript. Currently learning: Data Structures, Algorithms and System Design. Interests: Software Architecture, APIs and Scalable Applications. Philosophy: Clean Code, Continuous Learning and Practical Solutions." width="100%" />
+</div>
 
----
 
-## 🛠️ Technical Skills
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-stack.svg" width="100%" alt="Tech Stack" />
 
 <div align="center">
 
@@ -58,15 +56,16 @@ I enjoy transforming ideas into functional applications, exploring modern develo
 
 </div>
 
----
 
-## 🚀 Featured Projects
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-projects.svg" width="100%" alt="Featured Projects" />
 
 <div align="center">
   <p><em>Selected applications built to solve practical problems and explore real-world software engineering.</em></p>
 </div>
 
-### 1. LocalWorker — Service Booking & Management Platform
+<img src="./assets/project-1.svg" width="100%" alt="Project 1" />
 
 **A full-stack platform connecting customers with local service professionals.**
 
@@ -107,9 +106,7 @@ LocalWorker streamlines service discovery and booking through role-based dashboa
   <a href="https://github.com/harshal-269/Worker-Management"><img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="LocalWorker source code" /></a>
 </p>
 
----
-
-### 2. NexDrive — Cloud Drive with Microservices Architecture
+<img src="./assets/project-2.svg" width="100%" alt="Project 2" />
 
 **A cloud-drive-style file management application built with independently running Spring Boot services.**
 
@@ -156,9 +153,7 @@ NexDrive provides authenticated users with a workspace to upload, organize, prev
   <a href="https://github.com/harshal-269/NexDrive"><img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="NexDrive source code" /></a>
 </p>
 
----
-
-### 3. DEVTracker — Developer Productivity & Analytics Platform
+<img src="./assets/project-3.svg" width="100%" alt="Project 3" />
 
 **A centralized platform to track coding activity and monitor a developer's growth.**
 
@@ -201,9 +196,10 @@ DEVTracker brings development activity and problem-solving progress into one pla
   <a href="https://github.com/harshal-269/DEVTracker"><img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white" alt="DEVTracker source code" /></a>
 </p>
 
----
 
-## 🌐 Personal Portfolio
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-portfolio.svg" width="100%" alt="Personal Portfolio" />
 
 <div align="center">
 
@@ -217,9 +213,10 @@ DEVTracker brings development activity and problem-solving progress into one pla
 
 </div>
 
----
 
-## 📊 GitHub Analytics
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-analytics.svg" width="100%" alt="GitHub Analytics" />
 
 <div align="center">
 
@@ -247,9 +244,10 @@ DEVTracker brings development activity and problem-solving progress into one pla
 
 </div>
 
----
 
-## 🧩 Problem Solving & DSA
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-dsa.svg" width="100%" alt="Problem Solving and DSA" />
 
 <div align="center">
 
@@ -265,21 +263,19 @@ Strengthening algorithmic thinking, computational efficiency, and problem-solvin
 
 </div>
 
----
 
-## 🎯 Current Focus
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
 
-| Area | Objective |
-|:---|:---|
-| **Software Development** | Building maintainable full-stack applications |
-| **Backend Engineering** | Improving API design and application security |
-| **Problem Solving** | Strengthening data structures and algorithms |
-| **System Design** | Understanding scalable software architectures |
-| **Professional Growth** | Developing practical engineering experience |
+<img src="./assets/h-focus.svg" width="100%" alt="Current Focus" />
 
----
+<div align="center">
+<img src="./assets/focus.svg" alt="Current focus: Software Development, Backend Engineering, Problem Solving, System Design, Professional Growth" width="100%" />
+</div>
 
-## 🤝 Let's Connect
+
+<div align="center"><img src="./assets/divider.svg" width="100%" alt="" /></div>
+
+<img src="./assets/h-connect.svg" width="100%" alt="Let's Connect" />
 
 <div align="center">
 
@@ -295,4 +291,6 @@ Open to technical discussions, learning opportunities, and meaningful collaborat
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B70,100:2563EB&height=120&section=footer" alt="Profile footer" />
+<div align="center">
+<img src="./assets/footer.svg" alt="Learn consistently. Build meaningfully. Improve continuously." width="100%" />
+</div>

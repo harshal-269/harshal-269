@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72"><defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF" stop-opacity="0.6"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/></linearGradient></defs>
+<rect x="1" y="1" width="1198" height="70" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="14" y="12" width="48" height="48" rx="12" fill="url(#a)"/>
+<text x="38" y="45" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono','Courier New',monospace" font-size="20" font-weight="800" fill="#ffffff">03</text>
+<text x="82" y="46" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="800" fill="#e6edf3">Featured Projects</text>
+<rect x="640" y="35" width="540" height="2" rx="1" fill="url(#l)"/></svg>
